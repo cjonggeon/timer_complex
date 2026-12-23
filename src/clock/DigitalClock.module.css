@@ -1,0 +1,16 @@
+.face { width: 100%; }
+.digits {
+  font-size: clamp(3.25rem, 17vw, 7rem);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  white-space: nowrap;
+}
+.ms { font-size: 0.4em; color: var(--muted); }
+.track { height: 6px; margin-top: 1.25rem; border-radius: 3px; background: var(--line); overflow: hidden; }
+.fill { height: 100%; background: var(--accent); transform-origin: left; }
+.face[data-status='paused'] .digits { color: var(--muted); }
+.face[data-status='finished'] .digits,
+.face[data-status='awaitingConfirm'] .digits { color: var(--alert); }

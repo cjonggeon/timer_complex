@@ -1,0 +1,8 @@
+.app { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
+.header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 2rem; }
+.header h1 { margin: 0; font-size: 1.125rem; }
+.nav { display: flex; gap: 0.25rem; }
+.nav button { background: none; border-color: transparent; color: var(--muted); padding: 0.5rem 0.75rem; }
+.nav button[aria-current] { color: var(--text); background: var(--surface); border-color: var(--line); }
+.error { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; padding: 0.75rem 1rem; border: 1px solid var(--alert); border-radius: 8px; }
+.error button { flex-shrink: 0; }

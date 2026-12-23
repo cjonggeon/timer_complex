@@ -1,0 +1,12 @@
+.actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.actions button { min-width: 8rem; min-height: 3rem; }
+.save { display: flex; gap: 0.5rem; margin-top: 1rem; }
+.save input { flex: 1; min-width: 0; }
+.quick { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 0.5rem; }
+.quick button { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.75rem 1rem; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+.quick span { color: var(--muted); font-size: 0.875rem; }
+.running { text-align: center; }
+.running h2 { margin: 0 0 0.25rem; font-size: 1.25rem; overflow-wrap: anywhere; }
+.step { margin: 0.25rem 0; color: var(--muted); overflow-wrap: anywhere; }
+.message { min-height: 1.5em; margin: 1rem 0 0.25rem; font-weight: 600; }
+.hint { margin-top: 1.5rem; color: var(--muted); font-size: 0.875rem; }
