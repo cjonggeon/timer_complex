@@ -4,10 +4,10 @@
   font-weight: 300;
   line-height: 1.1;
   letter-spacing: -0.03em;
-  font-variant-numeric: tabular-nums;
   text-align: center;
   white-space: nowrap;
 }
+.digit { display: inline-flex; justify-content: center; width: 0.97ch; letter-spacing: 0; }
 .ms { font-size: 0.4em; color: var(--muted); }
 .track { height: 6px; margin-top: 1.25rem; border-radius: 3px; background: var(--line); overflow: hidden; }
 .fill { height: 100%; background: var(--accent); transform-origin: left; }
